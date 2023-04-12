@@ -1,0 +1,1 @@
+Add the bot to your server at [skyscraperbot.github.io](https://skyscraperbot.github.io)
