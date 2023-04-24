@@ -4,6 +4,6 @@ what weather does
 ## /forecast
 what forecast does
 ## /airquality
-what airquality does
+The command takes a city name as input and returns the air quality information, including AQI, PM2.5, and PM10 concentrations. 
 ## /spc
 What spc does
